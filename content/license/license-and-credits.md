@@ -15,7 +15,7 @@ aliases = ["/en/license/license-and-credits"]
 The contents of the SaferJourno guide are released under a [CC-BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).
 
 * Guide written by Ela Stapley and Nikita Mazurov
-* Guide edited by Łukasz Król and Ashley Fowler 
+* Guide edited by Łukasz Król and Ashley Fowler with contributions from Neil Blazevic
 * Website designed and developed by [Ura Design](https://ura.design/en/)
 * Localization and adaptation into Latin American Spanish by [SocialTIC](https://socialtic.org/) and [Fundacion Karisma](https://info.karisma.org.co/)
 
