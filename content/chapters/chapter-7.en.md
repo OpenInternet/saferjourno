@@ -107,6 +107,8 @@ Recommend that they set aside a chunk of time each week to review what data is a
 
 Some data is also being collected and re-sold by data brokers. There also exist some services which contact data brokers on your behalf and ask them to delete information about you. While many of those services are effective, they are also expensive. It's also possible to contact data brokers and do this type of work manually; for a quick guide on how to do so, check out [this page by Yael Grauer](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List).
 
+For readers comfortable with a local Python tool, [f*ck Data Brokers](https://databrokers.dev/) can prepare or send registry-based deletion requests from their own computer. It does not search broker sites or prove deletion. Because any opt-out request can disclose details to a broker that did not already have them, review every recipient and field before sending, and verify the outcome yourself.
+
 **Once my data has been taken down is it really gone?**
 
 Explain that once data has been put on the internet it is impossible to guarantee that it has been removed. This is because information is stored in the accounts of others, including family members, held in public databases, and captured via screenshots. Online data is also archived by online archive services, such as the [Wayback Machine](https://web.archive.org/). It is still important to take down any potentially harmful data to avoid it falling easily into the hands of harassers.
